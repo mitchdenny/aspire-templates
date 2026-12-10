@@ -8,7 +8,7 @@ Based on the official
 [`aspire-ts-cs-starter`](https://github.com/microsoft/aspire/tree/b2baebe8864c718587bd7d13cfe5460a80f83062/src/Aspire.ProjectTemplates/templates/aspire-ts-cs-starter)
 (the C#/TypeScript starter), retaining its MIT notice and frontend assets.
 Upstream build-time package placeholders are resolved here: Aspire defaults to
-the same 17.0.0 release as the other personal starter, while server dependencies
+the same 17.0.1 baseline as the other personal starter, while server dependencies
 use the pinned source's `eng/Versions.props`.
 If you enabled caching when creating this project, local
 runs use a Redis container and deployments use Azure Managed Redis.

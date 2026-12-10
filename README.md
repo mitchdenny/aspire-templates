@@ -42,8 +42,9 @@ aspire new \
 The interactive prompts offer caching, test frameworks and `.dev.localhost`
 URLs. For unattended default generation, add `--non-interactive` and
 `--suppress-agent-init`. The Aspire host metadata resolves one shared Aspire
-package version from NuGet (`[17.0.0,)`, stable by default); retain this metadata
-when using prerelease package feeds or channels supported by your CLI.
+package version from NuGet (`[17.0.1,)`, including newer prereleases while
+retaining the stable 17.0.1 minimum). The fallback version is 17.0.1; retain this
+metadata when using prerelease package feeds or channels supported by your CLI.
 No deployment is performed by generation. Local caching requires a container
 runtime; local development does not require Azure credentials.
 If the CLI detects an organizational configuration source, add
